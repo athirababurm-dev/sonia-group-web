@@ -1,0 +1,2309 @@
+[
+ {
+  "slug": "soft-drinks",
+  "name": "Soft Drinks & Drinking Waters",
+  "label": "BEVERAGES",
+  "description": "Soft drinks, fruit drinks, sodas and bottled drinking water.",
+  "image": "https://images.unsplash.com/photo-1543255006-d6395b6f1171?w=800&q=85",
+  "products": [
+   {
+    "name": "PEPSI",
+    "sub": "",
+    "description": "Refreshing carbonated soft drink.",
+    "image": "https://images.unsplash.com/photo-1629203851122-3726ecdf080e?w=700&q=85"
+   },
+   {
+    "name": "7UP",
+    "sub": "",
+    "description": "Lemon and lime flavoured soft drink.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVj5T29Fy6R4bSMKwhEd2o53vZ5p8_P_wx4JgdsKqkZQ&s"
+   },
+   {
+    "name": "MOUNTAIN DEW",
+    "sub": "",
+    "description": "Carbonated citrus flavoured drink.",
+    "image": "https://images.unsplash.com/photo-1622543925917-763c34d1a86e?w=700&q=85"
+   },
+   {
+    "name": "COCO COLA",
+    "sub": "",
+    "description": "Classic cola flavoured beverage.",
+    "image": "https://images.unsplash.com/photo-1554866585-cd94860890b7?w=700&q=85"
+   },
+   {
+    "name": "SPRITE MINT LEMON",
+    "sub": "",
+    "description": "Mint and lemon flavoured beverage.",
+    "image": "https://images.unsplash.com/photo-1581636625402-29b2a704ef13?w=700&q=85"
+   },
+   {
+    "name": "SPRITE ORDINARY",
+    "sub": "",
+    "description": "Classic lemon and lime soft drink.",
+    "image": "https://images.unsplash.com/photo-1625772299848-391b6a87d7b3?w=700&q=85"
+   },
+   {
+    "name": "MIRINDA",
+    "sub": "",
+    "description": "Fruit flavoured carbonated drink.",
+    "image": "https://images.unsplash.com/photo-1544145945-f90425340c7e?w=700&q=85"
+   },
+   {
+    "name": "FANTA",
+    "sub": "",
+    "description": "Refreshing fruit flavoured soft drink.",
+    "image": "https://images.unsplash.com/photo-1581006852262-e4307cf6283a?w=700&q=85"
+   },
+   {
+    "name": "RED BULL",
+    "sub": "",
+    "description": "Energy drink product.",
+    "image": "https://images.unsplash.com/photo-1581636625402-29b2a704ef13?w=700&q=85"
+   },
+   {
+    "name": "STAR",
+    "sub": "",
+    "description": "Fruit drink.",
+    "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=700&q=85"
+   },
+   {
+    "name": "STAR",
+    "sub": "",
+    "description": "Ginger and lemon sodas.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCqikyIkJ9vV-LnMp0WMsemafdA0Op8k_KZ9XxnH3-3w&s"
+   },
+   {
+    "name": "MELCO COOL",
+    "sub": "",
+    "description": "Flavoured drink.",
+    "image": "https://images.unsplash.com/photo-1543255006-d6395b6f1171?w=700&q=85"
+   },
+   {
+    "name": "RANI",
+    "sub": "",
+    "description": "Fruit drink.",
+    "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=700&q=85"
+   },
+   {
+    "name": "AL AIN",
+    "sub": "",
+    "description": "Drinking water.",
+    "image": "https://images.unsplash.com/photo-1523362628745-0c100150b504?w=700&q=85"
+   },
+   {
+    "name": "MASAFI",
+    "sub": "",
+    "description": "Drinking water.",
+    "image": "https://images.unsplash.com/photo-1564419320461-6870880221ad?w=700&q=85"
+   },
+   {
+    "name": "LIWA",
+    "sub": "",
+    "description": "Drinking water.",
+    "image": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=700&q=85"
+   },
+   {
+    "name": "MAI BLUE",
+    "sub": "",
+    "description": "Drinking water.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHQzgOZEee8ez-bLbHV1Ozsl32-pUYXzNwEpAcN4N9ug&s=10"
+   }
+  ]
+ },
+ {
+  "slug": "tea-coffee",
+  "name": "Tea & Coffee",
+  "label": "HOT BEVERAGES",
+  "description": "Tea powders, premium tea products and coffee.",
+  "image": "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=800&q=85",
+  "products": [
+   {
+    "name": "LIWA",
+    "sub": "",
+    "description": "Premium tea products.",
+    "image": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?w=700&q=85"
+   },
+   {
+    "name": "MAHRA",
+    "sub": "",
+    "description": "Tea powder products.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrUaWb-nTyhGkP26ny-SreLE2F-tUjZrfpFEghzfMXPQ&s=10"
+   },
+   {
+    "name": "NESCAFE",
+    "sub": "",
+    "description": "Coffee products.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPrBd_KnR9m666nTO0M3xnOYywvL6ondG6WUGX5PvtIA&s=10"
+   },
+   {
+    "name": "AVT",
+    "sub": "",
+    "description": "Premium tea products.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKiSwVkUowkllILSuNUtO0nEgeQ-talTJm4B74sn9waA&s"
+   },
+   {
+    "name": "ALOKOZAY",
+    "sub": "",
+    "description": "A range of tea products.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR00WyZ9FpJbXW8Dln5FYq_mAt30ku8DsXaBCZ4O9B1wg&s=10"
+   },
+   {
+    "name": "LORD CAFEE",
+    "sub": "",
+    "description": "Turkish coffee products.",
+    "image": "https://rukminim3.flixcart.com/image/480/640/xif0q/coffee/y/q/y/250-turkish-coffee-medium-roast-with-cardamom-pouch-1-instant-original-imagmxfxhqqwrgzt.jpeg?q=20"
+   },
+   {
+    "name": "JOHAR JOSHANDA",
+    "sub": "",
+    "description": "Johar Joshanda product.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ04YXsTxzMrIy8Q0spv1Xf08ZvwdGlylVV9gzQlMNgqA&s=10"
+   },
+   {
+    "name": "LIPTON",
+    "sub": "",
+    "description": "Tea powder products.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR67iEf1crmEFkhGtFWz-c6ZDsoZUM-kWwsFDxmyqsvqQ&s=10"
+   },
+   {
+    "name": "BROOKE BOND RED LABEL",
+    "sub": "",
+    "description": "Premium tea products.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGqV0gUY18enaKFgdE3xbQWNIsnd6gFaBV_TI-yAELyQ&s=10"
+   },
+   {
+    "name": "AL K BOUS",
+    "sub": "",
+    "description": "Tea powder products.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLC7Y4Jpd1dXECNBDD2bkVb1YSea3wi-5CXF5dGCt80g&s=10"
+   }
+  ]
+ },
+ {
+  "slug": "spices",
+  "name": "Spices",
+  "label": "SEASONINGS",
+  "description": "Masala powders, spice products and cooking ingredients.",
+  "image": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=800&q=85",
+  "products": [
+   {
+    "name": "PRAN",
+    "sub": "",
+    "description": "Pran food and spice products.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0wnOiB4y-611unucBLgLJy06p0oAcwltwSxUcbJkFsA&s=10"
+   },
+   {
+    "name": "HAYYAT",
+    "sub": "",
+    "description": "Hayyat spice products.",
+    "image": "https://images.unsplash.com/photo- spices"
+   },
+   {
+    "name": "QASURI METHI",
+    "sub": "",
+    "description": "Dried fenugreek leaves for cooking.",
+    "image": "https://images.unsplash.com/photo-1599909533730-f9d4f7e9b4e8?auto=format&fit=crop&w=700&q=80"
+   },
+   {
+    "name": "DAILY FRESH SEMOLINA",
+    "sub": "",
+    "description": "Semolina for everyday cooking and recipes.",
+    "image": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=700&q=80"
+   },
+   {
+    "name": "777",
+    "sub": "",
+    "description": "Spice powders.",
+    "image": "https://images.unsplash.com/photo-1532336414038-cf19250c5757?auto=format&fit=crop&w=700&q=80"
+   },
+   {
+    "name": "VIJAY",
+    "sub": "",
+    "description": "Curry powder and masala powder.",
+    "image": "https://images.unsplash.com/photo- spices"
+   },
+   {
+    "name": "MAHMOOD 500",
+    "sub": "",
+    "description": "Cardamom.",
+    "image": "https://images.unsplash.com/photo-1509358271058-acd22cc93898?auto=format&fit=crop&w=700&q=80"
+   },
+   {
+    "name": "88",
+    "sub": "",
+    "description": "Mustard seeds.",
+    "image": "https://images.unsplash.com/photo-1599909533730-f9d4f7e9b4e8?auto=format&fit=crop&w=700&q=80"
+   },
+   {
+    "name": "NAWAB",
+    "sub": "",
+    "description": "Raisins.",
+    "image": "https://images.unsplash.com/photo-1547514701-42782101795e?auto=format&fit=crop&w=700&q=80"
+   },
+   {
+    "name": "NELLARA",
+    "sub": "",
+    "description": "Spice powders.",
+    "image": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=700&q=80"
+   },
+   {
+    "name": "SOLDIER BRAND",
+    "sub": "",
+    "description": "Food colour.",
+    "image": "https://images.unsplash.com/photo-1615485500704-8e990f9900f5?auto=format&fit=crop&w=700&q=80"
+   },
+   {
+    "name": "DCL",
+    "sub": "",
+    "description": "Instant east.",
+    "image": "https://images.unsplash.com/photo-1627485937980-221c88ac04f9?auto=format&fit=crop&w=700&q=80"
+   },
+   {
+    "name": "EASTERN",
+    "sub": "",
+    "description": "Masala powders.",
+    "image": "https://images.unsplash.com/photo-1532336414038-cf19250c5757?auto=format&fit=crop&w=700&q=80"
+   },
+   {
+    "name": "SHAN",
+    "sub": "",
+    "description": "Masala powders.",
+    "image": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=700&q=80"
+   },
+   {
+    "name": "AHMED",
+    "sub": "",
+    "description": "Masala powders.",
+    "image": "https://images.unsplash.com/photo- spices"
+   },
+   {
+    "name": "NATIONAL",
+    "sub": "",
+    "description": "Masala powders.",
+    "image": "https://images.unsplash.com/photo- spices"
+   },
+   {
+    "name": "JAY",
+    "sub": "",
+    "description": "Masala powders.",
+    "image": "https://images.unsplash.com/photo-1532336414038-cf19250c5757?auto=format&fit=crop&w=700&q=80"
+   }
+  ]
+ },
+ {
+  "slug": "food-items",
+  "name": "Food Items",
+  "label": "GROCERY",
+  "description": "Packaged foods, noodles, biscuits, snacks, pickles and spreads.",
+  "image": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=800&q=85",
+  "products": [
+   {
+    "name": "SAN MARCO",
+    "sub": "",
+    "description": "San Marco food products.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzKgZhadOevBjsR-Kff5cJ4edYYAgwpELKpkjRzWVfMA&s=10"
+   },
+   {
+    "name": "ALWOROOD",
+    "sub": "",
+    "description": "Alworood food products.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKsUmToSBt0waM9lLO3z9vH19z2aej7Fq8wijxJZB8gA&s=10"
+   },
+   {
+    "name": "AHMED FOODS",
+    "sub": "",
+    "description": "Ahmed Foods range.",
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "INDOMIE",
+    "sub": "",
+    "description": "Instant noodles.",
+    "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "RUM PUM",
+    "sub": "",
+    "description": "Instant noodles.",
+    "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "WAI WAI",
+    "sub": "",
+    "description": "Instant noodles.",
+    "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "TIFFANY",
+    "sub": "",
+    "description": "Biscuits and chips.",
+    "image": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "OMAN CHIPS",
+    "sub": "",
+    "description": "Oman chips.",
+    "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "SALAD CHIPS",
+    "sub": "",
+    "description": "Salad chips.",
+    "image": "https://images.unsplash.com/photo-1566478989037-eec170784d0b?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "SOHAR CHIPS",
+    "sub": "",
+    "description": "Sohar chips.",
+    "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "ORYX",
+    "sub": "",
+    "description": "Biscuits.",
+    "image": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "NUTRO",
+    "sub": "",
+    "description": "Biscuits.",
+    "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "BELVITA KLEIJA",
+    "sub": "",
+    "description": "Biscuits.",
+    "image": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "BATWOOK",
+    "sub": "",
+    "description": "Chewing gum.",
+    "image": "https://images.unsplash.com/photo-1582058091505-f87a2e55a40f?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "SAT ISABGOL",
+    "sub": "",
+    "description": "Deer Brand.",
+    "image": "https://images.unsplash.com/photo-1505576399273-565b52d4ac71?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "LAY\u2019S",
+    "sub": "",
+    "description": "Chips.",
+    "image": "https://images.unsplash.com/photo-1566478989037-eec170784d0b?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "DING DONG",
+    "sub": "",
+    "description": "Chips.",
+    "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "SAFA GLUCOSE",
+    "sub": "",
+    "description": "Glucose food product.",
+    "image": "https://images.unsplash.com/photo-1505576399273-565b52d4ac71?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "BRITANIA GOOD DAY",
+    "sub": "",
+    "description": "Biscuits.",
+    "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "CAPTAIN OATS",
+    "sub": "",
+    "description": "Oats.",
+    "image": "https://images.unsplash.com/photo-1517673132405-a56a62b18caf?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "DAILY FRESH OATS",
+    "sub": "",
+    "description": "Oats.",
+    "image": "https://images.unsplash.com/photo-1517673132405-a56a62b18caf?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "LEEMA PINEAPPLE BROCKEN SLICE",
+    "sub": "",
+    "description": "Pineapple broken slice.",
+    "image": "https://images.unsplash.com/photo-1550258987-190a2d41a8ba?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "NATIONAL",
+    "sub": "",
+    "description": "Pickles.",
+    "image": "https://images.unsplash.com/photo-1472653525502-fc569e405a74?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "SABY",
+    "sub": "",
+    "description": "Pickles.",
+    "image": "https://images.unsplash.com/photo-1472653525502-fc569e405a74?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "SWETHA TELUGU",
+    "sub": "",
+    "description": "Pickles.",
+    "image": "https://images.unsplash.com/photo-1472653525502-fc569e405a74?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "PRIYA",
+    "sub": "",
+    "description": "Pickles.",
+    "image": "https://images.unsplash.com/photo-1472653525502-fc569e405a74?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "DR.KITCHEN",
+    "sub": "",
+    "description": "Mayonnaise.",
+    "image": "https://images.unsplash.com/photo-1472476443507-c7a5948772fc?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "HAYAT",
+    "sub": "",
+    "description": "Mayonnaise.",
+    "image": "https://images.unsplash.com/photo-1472476443507-c7a5948772fc?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "GOLDEN ROYAL",
+    "sub": "",
+    "description": "Green olives.",
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "NELLARA",
+    "sub": "",
+    "description": "Pickles.",
+    "image": "https://images.unsplash.com/photo-1472653525502-fc569e405a74?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "MAGGI",
+    "sub": "",
+    "description": "Maggi food products.",
+    "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "NUTTELLA",
+    "sub": "",
+    "description": "Peanut butter.",
+    "image": "https://images.unsplash.com/photo-1589367920969-ab8e050bbb04?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "AMAR",
+    "sub": "",
+    "description": "Peanut butter.",
+    "image": "https://images.unsplash.com/photo-1589367920969-ab8e050bbb04?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "AMERICAN",
+    "sub": "",
+    "description": "Peanut butter.",
+    "image": "https://images.unsplash.com/photo-1589367920969-ab8e050bbb04?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "SUPREME",
+    "sub": "",
+    "description": "Jams.",
+    "image": "https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "MAVERA",
+    "sub": "",
+    "description": "Jams.",
+    "image": "https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "VIRGINIA GREEN GARDEN",
+    "sub": "",
+    "description": "Mayonnaise.",
+    "image": "https://images.unsplash.com/photo-1472476443507-c7a5948772fc?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "AL SHIFA",
+    "sub": "",
+    "description": "Honey.",
+    "image": "https://images.unsplash.com/photo-1587049352851-8d4e89133924?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "VIRGINA GARDEN",
+    "sub": "",
+    "description": "Honey.",
+    "image": "https://images.unsplash.com/photo-1587049352851-8d4e89133924?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "AMERICAN HARVEST",
+    "sub": "",
+    "description": "Honey.",
+    "image": "https://images.unsplash.com/photo-1587049352851-8d4e89133924?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "LUI",
+    "sub": "",
+    "description": "Tomotto paste.",
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "AL AIN",
+    "sub": "",
+    "description": "Tomotto paste.",
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "DR. KITCHEN",
+    "sub": "",
+    "description": "Tomotto ketchup.",
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=85"
+   },
+   {
+    "name": "HAYAT",
+    "sub": "",
+    "description": "Tomotto ketchup.",
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=85"
+   }
+  ]
+ },
+ {
+  "slug": "flours",
+  "name": "Flours",
+  "label": "GRAINS & FLOUR",
+  "description": "Different flour and millet-based products.",
+  "image": "https://images.unsplash.com/photo-1627485937980-221c88ac04f9?w=800&q=85",
+  "products": [
+   {
+    "name": "AL-BAKER",
+    "sub": "",
+    "description": "Flour products for everyday cooking and baking.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbMiMHSQxRKz3pfnWRHEN8HGPDRwiEBopzhJ3o_d1JBA&s=10"
+   },
+   {
+    "name": "GREEN MILLS",
+    "sub": "",
+    "description": "Green Mills flour products.",
+    "image": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=700&q=80"
+   },
+   {
+    "name": "CHAKKI FRESH",
+    "sub": "",
+    "description": "Chakki Fresh flour products.",
+    "image": "https://m.media-amazon.com/images/I/71LVN9s4euL.jpg"
+   },
+   {
+    "name": "ZEAL",
+    "sub": "",
+    "description": "Green millet.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2Ciyr7HeoFztYY7QS3qEwlcMnP-lFg9p_IwZX3IBLXq9urpykjbBg9Zs&s=10"
+   }
+  ]
+ },
+ {
+  "slug": "plastics",
+  "name": "Plastics",
+  "label": "HOUSEHOLD",
+  "description": "Plastic utility items, disposable products and cleaning accessories.",
+  "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=800&q=85",
+  "products": [
+   {
+    "name": "SOLAR SOAP BOX",
+    "sub": "",
+    "description": "Soap storage box.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTczn75lOsH-2YxyjXp8a_7ThPsYTSamnRFQl07nubFnbTjNUWXEkSH79N8&s=10"
+   },
+   {
+    "name": "EASY SPOUNGE",
+    "sub": "",
+    "description": "Household cleaning sponge.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlFTeav6n8TIl1EYdtNqj4E4zN8dC7KQi5UCS6cyWpsQ&s=10"
+   },
+   {
+    "name": "BADR LIGHT SPOUNGE",
+    "sub": "",
+    "description": "Cleaning sponge.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTAltEdCkWQJYSiW-zirOP-0AviyDZwmgccjuKB_0s1w&s"
+   },
+   {
+    "name": "KITCHEN CROWN STEEL ROLL",
+    "sub": "",
+    "description": "Kitchen cleaning steel roll.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBcjiVWzgBQG0tv85N9e2j7CaiJun87T73HwKwLhdglRfKTgHDA_vEWSH5&s=10"
+   },
+   {
+    "name": "OXY MOPS AND BRUSHES",
+    "sub": "",
+    "description": "Cleaning mops and brushes.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTygy6Mj1Hj-A_ObnAXc2Q2jLoZGHWAmlmzIasUJt0qdw&s"
+   },
+   {
+    "name": "COMBS",
+    "sub": "",
+    "description": "Personal care combs.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8G1dvNzsw276cLjNeB8JFUYRt_IYCoWDQiaQ7PTOPJg&s=10"
+   },
+   {
+    "name": "CHUNA DUBBA",
+    "sub": "",
+    "description": "Household storage container.",
+    "image": "https://m.media-amazon.com/images/I/811MwYR17VL.jpg"
+   },
+   {
+    "name": "PLASTIC ROPE",
+    "sub": "",
+    "description": "Plastic utility rope.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQz2cx0jVEoIuzt33iiSEU-Bgu8AsKKR5HlrCeiB6f5zg&s=10"
+   },
+   {
+    "name": "SOLAR WASHING BRUSH",
+    "sub": "",
+    "description": "Washing and cleaning brush.",
+    "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/mop-cleaning-wipe/2/7/q/1-gsol-bm-nyl-4m-solgenix0-cordless-original-imahnvqhgumrt2c4.jpeg?q=70"
+   },
+   {
+    "name": "PAPER CUP",
+    "sub": "",
+    "description": "Disposable paper cups.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5-AcG96gGvKEclaLjzRv0k3yKuYSxScZkldUxEG2dew&s=10"
+   },
+   {
+    "name": "SHALIMAR PLASTIC GLASS",
+    "sub": "",
+    "description": "Disposable plastic glasses.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2asUKYL4XPJBM8XPsoiC-93B-kgN2u81_AL837M6_looPyNZ-Qd_4RtZh&s=10"
+   },
+   {
+    "name": "SUPRA TABLE SHEET",
+    "sub": "",
+    "description": "Table covering sheet.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu5w486qUd-f9txkAN_h983wzjo5MyQqBqLPwoC9CZ7A&s=10"
+   },
+   {
+    "name": "VEGITABLE ROLL",
+    "sub": "",
+    "description": "Vegetable wrapping and storage roll.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjc3iddjoQKUuCSe8yhWFDG6kJ3vAd0VqbdPMEnS2WTA&s=10"
+   },
+   {
+    "name": "ALUMINIUM FOIL",
+    "sub": "",
+    "description": "Kitchen aluminium foil.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhCtcyTII7iBDD1Nh-WgOkrTAktOJBSySw_ltr_Tc2qg&s=10"
+   },
+   {
+    "name": "SHALIMAR PLASTIC BAGS",
+    "sub": "",
+    "description": "Plastic storage and carry bags.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvxXY_xk70civgMjGSzvMQsl3zHig5FEnv2tJWi9jbBg&s=10"
+   },
+   {
+    "name": "GARBAGE BAGS",
+    "sub": "",
+    "description": "Waste disposal bags.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTy7Ritniu79Mxwd_x4J0EbpEG9PLbrK7n0ft_EA7iS_Q&s=10"
+   },
+   {
+    "name": "MPC PLASTIC BOWL",
+    "sub": "",
+    "description": "Plastic serving and storage bowl.",
+    "image": "https://m.media-amazon.com/images/I/416jqnCYXEL._AC_UF894,1000_QL80_.jpg"
+   },
+   {
+    "name": "TEB DISPOSIBLE PLASTIC SPOON",
+    "sub": "",
+    "description": "Disposable plastic spoons.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHR3H7ZIbA0JCtZlvn8wI9Ew6hN9JXd-JxIl-HFbiNxQ&s=10"
+   }
+  ]
+ },
+ {
+  "slug": "pulses",
+  "name": "Pulses",
+  "label": "GROCERY",
+  "description": "Pulses and the other products listed in this category.",
+  "image": "https://images.unsplash.com/photo-1515543904379-3d757afe72e4?w=800&q=85",
+  "products": [
+   {
+    "name": "SOHNA",
+    "sub": "",
+    "description": "Sohna food products.",
+    "image": "https://images.unsplash.com/photo-1515543904379-3d757afe72e4?w=700&q=80"
+   },
+   {
+    "name": "GOLDEN ROYAL MASHROOM",
+    "sub": "",
+    "description": "Mushroom products.",
+    "image": "https://images.unsplash.com/photo-1504545102780-26774c1bb073?w=700&q=80"
+   },
+   {
+    "name": "HILWA CHICKEN STOCK",
+    "sub": "",
+    "description": "Chicken stock.",
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?w=700&q=80"
+   },
+   {
+    "name": "VIRGINA GREEN GARDEN HOMOS TAHINA",
+    "sub": "",
+    "description": "Homos tahina.",
+    "image": "https://images.unsplash.com/photo-1472476443507-c7a5948772fc?w=700&q=80"
+   },
+   {
+    "name": "ZWAN",
+    "sub": "",
+    "description": "Zwan food products.",
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?w=700&q=80"
+   },
+   {
+    "name": "FRESH CO CORN FLOUR",
+    "sub": "",
+    "description": "Corn flour.",
+    "image": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=700&q=80"
+   },
+   {
+    "name": "777 TAMRIND",
+    "sub": "",
+    "description": "Tamarind.",
+    "image": "https://images.unsplash.com/photo-1603905179139-d6c4e9f8e6a2?w=700&q=80"
+   },
+   {
+    "name": "555 SARDINES",
+    "sub": "",
+    "description": "Canned sardines.",
+    "image": "https://images.unsplash.com/photo-1535399831218-d5bd36d1a6b3?w=700&q=80"
+   },
+   {
+    "name": "QUASURI METHI",
+    "sub": "",
+    "description": "Qasuri methi.",
+    "image": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=700&q=80"
+   },
+   {
+    "name": "MARA ITALIAN GOODNESS PRODUCTS",
+    "sub": "",
+    "description": "Italian food products.",
+    "image": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=700&q=80"
+   },
+   {
+    "name": "AMERICAN LIGHT MEAT TUNA",
+    "sub": "",
+    "description": "Light meat tuna.",
+    "image": "https://images.unsplash.com/photo-1535399831218-d5bd36d1a6b3?w=700&q=80"
+   },
+   {
+    "name": "WORLD RECIEPES CANNED SARDINE",
+    "sub": "",
+    "description": "Canned sardines.",
+    "image": "https://images.unsplash.com/photo-1535399831218-d5bd36d1a6b3?w=700&q=80"
+   },
+   {
+    "name": "LEEMA CANNED SARDINES",
+    "sub": "",
+    "description": "Canned sardines.",
+    "image": "https://images.unsplash.com/photo-1535399831218-d5bd36d1a6b3?w=700&q=80"
+   },
+   {
+    "name": "SPIKE LIGHT MEAT TUNA",
+    "sub": "",
+    "description": "Light meat tuna.",
+    "image": "https://images.unsplash.com/photo-1535399831218-d5bd36d1a6b3?w=700&q=80"
+   },
+   {
+    "name": "GOLDEN ROYAL",
+    "sub": "",
+    "description": "Tuna flakes.",
+    "image": "https://images.unsplash.com/photo-1535399831218-d5bd36d1a6b3?w=700&q=80"
+   },
+   {
+    "name": "ALALAI",
+    "sub": "",
+    "description": "Skip jack tuna.",
+    "image": "https://images.unsplash.com/photo-1535399831218-d5bd36d1a6b3?w=700&q=80"
+   },
+   {
+    "name": "MITCHELL\u2019SSARSON KA SAAG",
+    "sub": "",
+    "description": "Sarson ka saag.",
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?w=700&q=80"
+   },
+   {
+    "name": "CALIFORNIA GARDEN",
+    "sub": "",
+    "description": "Solid skip jack tuna.",
+    "image": "https://images.unsplash.com/photo-1535399831218-d5bd36d1a6b3?w=700&q=80"
+   },
+   {
+    "name": "PANKAJ PAPPAD",
+    "sub": "",
+    "description": "Pappad products.",
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?w=700&q=80"
+   },
+   {
+    "name": "NELLARA TAMRIND AND BLACK TAMRIND",
+    "sub": "",
+    "description": "Tamarind and black tamarind.",
+    "image": "https://images.unsplash.com/photo-1603905179139-d6c4e9f8e6a2?w=700&q=80"
+   },
+   {
+    "name": "777 DALS",
+    "sub": "",
+    "description": "Dals and pulses.",
+    "image": "https://images.unsplash.com/photo-1515543904379-3d757afe72e4?w=700&q=80"
+   },
+   {
+    "name": "88 MOONG WHOLES",
+    "sub": "",
+    "description": "Whole moong beans.",
+    "image": "https://images.unsplash.com/photo-1515543904379-3d757afe72e4?w=700&q=80"
+   },
+   {
+    "name": "VOLGA SOYA WADI",
+    "sub": "",
+    "description": "Soya wadi.",
+    "image": "https://images.unsplash.com/photo-1515543904379-3d757afe72e4?w=700&q=80"
+   },
+   {
+    "name": "VOLGA SEMOLINA",
+    "sub": "",
+    "description": "Semolina.",
+    "image": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=700&q=80"
+   }
+  ]
+ },
+ {
+  "slug": "rice",
+  "name": "Rice",
+  "label": "GRAINS",
+  "description": "Rice brands and varieties available for wholesale and retail.",
+  "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?w=800&q=85",
+  "products": [
+   {
+    "name": "LUCKY GOLD",
+    "sub": "",
+    "description": "Rice products.",
+    "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=700&q=80"
+   },
+   {
+    "name": "VOLGA",
+    "sub": "",
+    "description": "Rice products.",
+    "image": "https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?auto=format&fit=crop&w=700&q=80"
+   },
+   {
+    "name": "GAUTHAM",
+    "sub": "",
+    "description": "Rice products.",
+    "image": "https://images.unsplash.com/photo-1516684732162-798a0062be99?auto=format&fit=crop&w=700&q=80"
+   },
+   {
+    "name": "MAHMOOD",
+    "sub": "",
+    "description": "Rice products.",
+    "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=700&q=80"
+   },
+   {
+    "name": "PRL",
+    "sub": "",
+    "description": "Rice products.",
+    "image": "https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?auto=format&fit=crop&w=700&q=80"
+   },
+   {
+    "name": "M.J RICE MANJESWARI",
+    "sub": "",
+    "description": "Manjeswari rice.",
+    "image": "https://images.unsplash.com/photo-1516684732162-798a0062be99?auto=format&fit=crop&w=700&q=80"
+   },
+   {
+    "name": "MUMTAS RICE",
+    "sub": "",
+    "description": "Rice products.",
+    "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=700&q=80"
+   },
+   {
+    "name": "JHAKAS",
+    "sub": "",
+    "description": "Rice products.",
+    "image": "https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?auto=format&fit=crop&w=700&q=80"
+   }
+  ]
+ },
+ {
+  "slug": "soaps-shampoo",
+  "name": "Soaps & Shampoo",
+  "label": "PERSONAL CARE",
+  "description": "Bath soaps, shampoos and personal care products.",
+  "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=800&q=85",
+  "products": [
+   {
+    "name": "DETTOL SOAP",
+    "sub": "",
+    "description": "Dettol bathing soap.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=80"
+   },
+   {
+    "name": "CINTHOL SOAP",
+    "sub": "",
+    "description": "Cinthol bathing soap.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=80"
+   },
+   {
+    "name": "SILKA PAPAYA SOAP",
+    "sub": "",
+    "description": "Papaya bathing soap.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=80"
+   },
+   {
+    "name": "MYSOP SOAP",
+    "sub": "",
+    "description": "Mysop bathing soap.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=80"
+   },
+   {
+    "name": "DOVE SOAP",
+    "sub": "",
+    "description": "Dove beauty bathing soap.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=80"
+   },
+   {
+    "name": "LUX SOAP",
+    "sub": "",
+    "description": "Lux bathing soap.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=80"
+   },
+   {
+    "name": "LIFEBOY SOAP",
+    "sub": "",
+    "description": "Lifebuoy bathing soap.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=80"
+   },
+   {
+    "name": "MEDIMIX SOAP",
+    "sub": "",
+    "description": "Medimix bathing soap.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=80"
+   },
+   {
+    "name": "PALMOLIVE SOAP",
+    "sub": "",
+    "description": "Palmolive bathing soap.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=80"
+   },
+   {
+    "name": "IMPERIAL LEATHER SOAP",
+    "sub": "",
+    "description": "Imperial Leather bathing soap.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=80"
+   },
+   {
+    "name": "SAFEGUARD SOAP",
+    "sub": "",
+    "description": "Safeguard bathing soap.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=80"
+   },
+   {
+    "name": "CHANDRIKA SOAP",
+    "sub": "",
+    "description": "Chandrika bathing soap.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=80"
+   },
+   {
+    "name": "JO SOAP",
+    "sub": "",
+    "description": "Jo bathing soap.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=80"
+   },
+   {
+    "name": "SANTOOR SOAP",
+    "sub": "",
+    "description": "Santoor bathing soap.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=80"
+   },
+   {
+    "name": "PEARS SOAP",
+    "sub": "",
+    "description": "Pears bathing soap.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=80"
+   },
+   {
+    "name": "INDO SOAP",
+    "sub": "",
+    "description": "Indo bathing soap.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=80"
+   },
+   {
+    "name": "HAMAM SOAP",
+    "sub": "",
+    "description": "Hamam bathing soap.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=80"
+   },
+   {
+    "name": "CLEOPATRA SOAP",
+    "sub": "",
+    "description": "Cleopatra bathing soap.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=80"
+   },
+   {
+    "name": "HEAD AND SHOULDERS SHAMPOO",
+    "sub": "",
+    "description": "Head and Shoulders shampoo.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=80"
+   },
+   {
+    "name": "PANTENE",
+    "sub": "",
+    "description": "Pantene hair care products.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=80"
+   },
+   {
+    "name": "DOVE",
+    "sub": "",
+    "description": "Dove hair care products.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=80"
+   },
+   {
+    "name": "SUNSILK",
+    "sub": "",
+    "description": "Sunsilk hair care products.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=80"
+   },
+   {
+    "name": "CLEAR MEN AND WOMAN",
+    "sub": "",
+    "description": "Clear shampoo for men and women.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=80"
+   }
+  ]
+ },
+ {
+  "slug": "personal-care",
+  "name": "Stationery",
+  "label": "OFFICE & SCHOOL",
+  "description": "Everyday stationery, writing materials and school or office supplies.",
+  "image": "https://images.unsplash.com/photo-1455390582262-044c259c8a1b?w=800&q=85",
+  "products": [
+   {
+    "name": "RE CARE",
+    "sub": "Air Fresheners",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=700&q=85"
+   },
+   {
+    "name": "CONCORD",
+    "sub": "Air Fresheners",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=700&q=85"
+   },
+   {
+    "name": "ARDAL ZAFARAN",
+    "sub": "Air Fresheners",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=700&q=85"
+   },
+   {
+    "name": "66 DAYS CAR CENTS",
+    "sub": "Air Fresheners",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=700&q=85"
+   },
+   {
+    "name": "AL REHAB",
+    "sub": "Perfumes",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1594035910387-fea47794261f?w=700&q=85"
+   },
+   {
+    "name": "MARYAM",
+    "sub": "Perfumes",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1594035910387-fea47794261f?w=700&q=85"
+   },
+   {
+    "name": "DIRHAM",
+    "sub": "Perfumes",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1594035910387-fea47794261f?w=700&q=85"
+   },
+   {
+    "name": "MOUSUF",
+    "sub": "Perfumes",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1594035910387-fea47794261f?w=700&q=85"
+   },
+   {
+    "name": "BLUE FOR MEN",
+    "sub": "Perfumes",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1594035910387-fea47794261f?w=700&q=85"
+   },
+   {
+    "name": "BLUE FOR WOMEN",
+    "sub": "Perfumes",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1594035910387-fea47794261f?w=700&q=85"
+   },
+   {
+    "name": "ETERNAL",
+    "sub": "Perfumes",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1594035910387-fea47794261f?w=700&q=85"
+   },
+   {
+    "name": "AL REHAB",
+    "sub": "Attar",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=700&q=85"
+   },
+   {
+    "name": "MARYAM",
+    "sub": "Body Lotion",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=85"
+   },
+   {
+    "name": "RAJA",
+    "sub": "Body Lotion",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=85"
+   },
+   {
+    "name": "FLOWER",
+    "sub": "Perfumed Talc",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=700&q=85"
+   },
+   {
+    "name": "ENCHANTEUR",
+    "sub": "Perfumed Talc",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=700&q=85"
+   },
+   {
+    "name": "NYCIL DEODORANT",
+    "sub": "Deodorants & Roll-ons",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?w=700&q=85"
+   },
+   {
+    "name": "FOGG",
+    "sub": "Deodorants & Roll-ons",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?w=700&q=85"
+   },
+   {
+    "name": "GATSBY",
+    "sub": "Deodorants & Roll-ons",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?w=700&q=85"
+   },
+   {
+    "name": "NIVEA ROLL ON",
+    "sub": "Deodorants & Roll-ons",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?w=700&q=85"
+   },
+   {
+    "name": "FA ROLL ON",
+    "sub": "Deodorants & Roll-ons",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?w=700&q=85"
+   },
+   {
+    "name": "LATTAFA DEODORANT",
+    "sub": "Deodorants & Roll-ons",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?w=700&q=85"
+   },
+   {
+    "name": "AXE DEODORANT",
+    "sub": "Deodorants & Roll-ons",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?w=700&q=85"
+   },
+   {
+    "name": "GLOW LOVELY",
+    "sub": "Creams & Gels",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=700&q=85"
+   },
+   {
+    "name": "GLOW HANDSOME",
+    "sub": "Creams & Gels",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=700&q=85"
+   },
+   {
+    "name": "SMART AND HANDSOME",
+    "sub": "Creams & Gels",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=700&q=85"
+   },
+   {
+    "name": "SUN BLOCK STAR SUN CREAM",
+    "sub": "Creams & Gels",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=700&q=85"
+   },
+   {
+    "name": "SUN BLOCK LAFRESH SUN CREAM",
+    "sub": "Creams & Gels",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=700&q=85"
+   },
+   {
+    "name": "SUN BLOCK ZIORA SUN CREAM",
+    "sub": "Creams & Gels",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=700&q=85"
+   },
+   {
+    "name": "TIBET SNOW CREAM",
+    "sub": "Creams & Gels",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=700&q=85"
+   },
+   {
+    "name": "GATSBY GEL",
+    "sub": "Creams & Gels",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=700&q=85"
+   },
+   {
+    "name": "NIVEA CREAM",
+    "sub": "Creams & Gels",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=700&q=85"
+   },
+   {
+    "name": "DOVE CREAM",
+    "sub": "Creams & Gels",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=700&q=85"
+   },
+   {
+    "name": "VASELINE CREAM",
+    "sub": "Creams & Gels",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=700&q=85"
+   },
+   {
+    "name": "BRYLCREAM",
+    "sub": "Hair Cream",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?w=700&q=85"
+   },
+   {
+    "name": "PARACHUTE",
+    "sub": "Hair Cream",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?w=700&q=85"
+   },
+   {
+    "name": "VATIKA",
+    "sub": "Hair Cream",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?w=700&q=85"
+   },
+   {
+    "name": "JUNSUI",
+    "sub": "Face Wash",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?w=700&q=85"
+   },
+   {
+    "name": "HIMALAYA",
+    "sub": "Face Wash",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?w=700&q=85"
+   },
+   {
+    "name": "KUMARIKA HAIR OIL",
+    "sub": "Hair Oils",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=85"
+   },
+   {
+    "name": "HIMAMI NAVARATNA",
+    "sub": "Hair Oils",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=85"
+   },
+   {
+    "name": "KEO KARPIN HAIR OIL",
+    "sub": "Hair Oils",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=85"
+   },
+   {
+    "name": "VATIKA NATURALS HAIR OIL",
+    "sub": "Hair Oils",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=85"
+   },
+   {
+    "name": "ALMOND DROPS HAIR OIL",
+    "sub": "Hair Oils",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=85"
+   },
+   {
+    "name": "PARACHUTE SAMPOORNA HAIR OIL",
+    "sub": "Hair Oils",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=85"
+   },
+   {
+    "name": "PARACHUTE COCONUT OIL",
+    "sub": "Hair Oils",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=85"
+   },
+   {
+    "name": "PARACHUTE JASMINE FLORA HAIR OIL",
+    "sub": "Hair Oils",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=85"
+   },
+   {
+    "name": "VASELINE HAIR TONIC OIL",
+    "sub": "Hair Oils",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=85"
+   },
+   {
+    "name": "LABELLO",
+    "sub": "Lip Balm",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=700&q=85"
+   },
+   {
+    "name": "SENORITA",
+    "sub": "Lip Balm",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=700&q=85"
+   },
+   {
+    "name": "KOLESTONE",
+    "sub": "Natural Hair Colour",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=700&q=85"
+   },
+   {
+    "name": "ROYAL BLACK HENNA",
+    "sub": "Natural Hair Colour",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=700&q=85"
+   },
+   {
+    "name": "SISO HAIR COLOUR",
+    "sub": "Natural Hair Colour",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=700&q=85"
+   },
+   {
+    "name": "HENNA SPEEDY HAIR COLOUR",
+    "sub": "Natural Hair Colour",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=700&q=85"
+   },
+   {
+    "name": "MALANO HAIR COLOUR",
+    "sub": "Natural Hair Colour",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=700&q=85"
+   },
+   {
+    "name": "APPLE HAIR COLOUR CREAM",
+    "sub": "Natural Hair Colour",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=700&q=85"
+   },
+   {
+    "name": "AXE BRAND MEDICINE OIL",
+    "sub": "Medical & Pain Relief Items",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1603398938378-e54eab446dde?w=700&q=85"
+   },
+   {
+    "name": "OMEGA PAIN KILLER",
+    "sub": "Medical & Pain Relief Items",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1603398938378-e54eab446dde?w=700&q=85"
+   },
+   {
+    "name": "MOOV PAIN RELIEF",
+    "sub": "Medical & Pain Relief Items",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1603398938378-e54eab446dde?w=700&q=85"
+   },
+   {
+    "name": "DEEP HEET PAIN RELIEF",
+    "sub": "Medical & Pain Relief Items",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1603398938378-e54eab446dde?w=700&q=85"
+   },
+   {
+    "name": "TIGER BALM",
+    "sub": "Medical & Pain Relief Items",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1603398938378-e54eab446dde?w=700&q=85"
+   },
+   {
+    "name": "ZANDU BALM",
+    "sub": "Medical & Pain Relief Items",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1603398938378-e54eab446dde?w=700&q=85"
+   },
+   {
+    "name": "SAANTAVIK BAND AID",
+    "sub": "Medical & Pain Relief Items",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1603398938378-e54eab446dde?w=700&q=85"
+   },
+   {
+    "name": "RADIAN PAIN RELIEF",
+    "sub": "Medical & Pain Relief Items",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1603398938378-e54eab446dde?w=700&q=85"
+   },
+   {
+    "name": "SIGLO HEEL REPAIR",
+    "sub": "Heel Repair",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=700&q=85"
+   },
+   {
+    "name": "LATIF SAEED SURUMA",
+    "sub": "Suruma",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=700&q=85"
+   },
+   {
+    "name": "KHOJATI SURUMA",
+    "sub": "Suruma",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=700&q=85"
+   },
+   {
+    "name": "VEET HAIR REMOVER CREAM",
+    "sub": "Hair Remover Cream",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=700&q=85"
+   },
+   {
+    "name": "INTERBIRDS",
+    "sub": "Sewing Thread",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1584992236310-6edddc08acff?w=700&q=85"
+   },
+   {
+    "name": "PIFPAF INSECT SPRAY",
+    "sub": "Insect Spray",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1585421514738-01798e348b17?w=700&q=85"
+   },
+   {
+    "name": "CYCLE",
+    "sub": "Incense Sticks",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1603006905003-be475563bc59?w=700&q=85"
+   },
+   {
+    "name": "VIJI",
+    "sub": "Incense Sticks",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1603006905003-be475563bc59?w=700&q=85"
+   },
+   {
+    "name": "CONCORD",
+    "sub": "Incense Sticks",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1603006905003-be475563bc59?w=700&q=85"
+   },
+   {
+    "name": "THREE STAR SCISSORS",
+    "sub": "Scissors",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1455390582262-044c259c8a1b?w=700&q=85"
+   },
+   {
+    "name": "ZAJEL MANICURE SCISSORS",
+    "sub": "Scissors",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1455390582262-044c259c8a1b?w=700&q=85"
+   },
+   {
+    "name": "SEA PEARL",
+    "sub": "Cotton Buds",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=85"
+   },
+   {
+    "name": "SUPER GLUE",
+    "sub": "Super Glue",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=700&q=85"
+   },
+   {
+    "name": "NKT LIGHTER",
+    "sub": "Lighters & Butane Gas",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1586864387789-628af9feed72?w=700&q=85"
+   },
+   {
+    "name": "BAIDA LIGHTER",
+    "sub": "Lighters & Butane Gas",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1586864387789-628af9feed72?w=700&q=85"
+   },
+   {
+    "name": "FINIX LIGHTER",
+    "sub": "Lighters & Butane Gas",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1586864387789-628af9feed72?w=700&q=85"
+   },
+   {
+    "name": "BUTAN GAS",
+    "sub": "Lighters & Butane Gas",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1586864387789-628af9feed72?w=700&q=85"
+   },
+   {
+    "name": "WD-40",
+    "sub": "WD-40",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1586864387789-628af9feed72?w=700&q=85"
+   },
+   {
+    "name": "DENIM AFTER SHAVE",
+    "sub": "After Shave",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1621607512214-68297480165e?w=700&q=85"
+   },
+   {
+    "name": "CONCORD AFTER SHAVE",
+    "sub": "After Shave",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1621607512214-68297480165e?w=700&q=85"
+   },
+   {
+    "name": "GILLETTE SHAVING FOAM",
+    "sub": "Shaving Products",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1621607512022-6aecc4fed814?w=700&q=85"
+   },
+   {
+    "name": "LAFRESH HAND WASH",
+    "sub": "Hand Wash",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1585421514738-01798e348b17?w=700&q=85"
+   },
+   {
+    "name": "ABAAN HAND WASH",
+    "sub": "Hand Wash",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1585421514738-01798e348b17?w=700&q=85"
+   },
+   {
+    "name": "PANASONIC BATTERIES",
+    "sub": "Batteries",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=700&q=85"
+   },
+   {
+    "name": "ENERGIZER ALKALINE BATTERIES",
+    "sub": "Batteries",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=700&q=85"
+   },
+   {
+    "name": "EVERYDAY BATTERIES",
+    "sub": "Batteries",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=700&q=85"
+   },
+   {
+    "name": "GIGIS PEN",
+    "sub": "Pens & Markers",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1455390582262-044c259c8a1b?w=700&q=85"
+   },
+   {
+    "name": "VIGO PEN",
+    "sub": "Pens & Markers",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1455390582262-044c259c8a1b?w=700&q=85"
+   },
+   {
+    "name": "CELLO PEN",
+    "sub": "Pens & Markers",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1455390582262-044c259c8a1b?w=700&q=85"
+   },
+   {
+    "name": "NATARAJ PEN",
+    "sub": "Pens & Markers",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1455390582262-044c259c8a1b?w=700&q=85"
+   },
+   {
+    "name": "DOLLAR PERMANENT MARKER",
+    "sub": "Pens & Markers",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1455390582262-044c259c8a1b?w=700&q=85"
+   },
+   {
+    "name": "SMOOTHLINE PERMANENT MARKER",
+    "sub": "Pens & Markers",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1455390582262-044c259c8a1b?w=700&q=85"
+   },
+   {
+    "name": "FLEMINGO CORRECTION PEN",
+    "sub": "Pens & Markers",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1455390582262-044c259c8a1b?w=700&q=85"
+   },
+   {
+    "name": "TREET TIDY BODY RAZOR",
+    "sub": "Razors",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1621607512214-68297480165e?w=700&q=85"
+   },
+   {
+    "name": "LORD RAZOR",
+    "sub": "Razors",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1621607512214-68297480165e?w=700&q=85"
+   },
+   {
+    "name": "WETELL BODY RAZOR",
+    "sub": "Razors",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1621607512214-68297480165e?w=700&q=85"
+   },
+   {
+    "name": "GILLETTE RAZOR",
+    "sub": "Razors",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1621607512214-68297480165e?w=700&q=85"
+   },
+   {
+    "name": "CONCORD RAZOR",
+    "sub": "Razors",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1621607512214-68297480165e?w=700&q=85"
+   },
+   {
+    "name": "ROSE POCKET TISSUE",
+    "sub": "Tissues",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1583947215259-38e31be8751f?w=700&q=85"
+   },
+   {
+    "name": "FINE POCKET TISSUE",
+    "sub": "Tissues",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1583947215259-38e31be8751f?w=700&q=85"
+   },
+   {
+    "name": "MASSAFI TISSUE",
+    "sub": "Tissues",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1583947215259-38e31be8751f?w=700&q=85"
+   },
+   {
+    "name": "ALOKOZAY TISSUE",
+    "sub": "Tissues",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1583947215259-38e31be8751f?w=700&q=85"
+   },
+   {
+    "name": "ALFAJR TISSUE",
+    "sub": "Tissues",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1583947215259-38e31be8751f?w=700&q=85"
+   },
+   {
+    "name": "AL AIN TISSUE",
+    "sub": "Tissues",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1583947215259-38e31be8751f?w=700&q=85"
+   },
+   {
+    "name": "PRAN TISSUE",
+    "sub": "Tissues",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1583947215259-38e31be8751f?w=700&q=85"
+   },
+   {
+    "name": "HI CARE TISSUE",
+    "sub": "Tissues",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1583947215259-38e31be8751f?w=700&q=85"
+   }
+  ]
+ },
+ {
+  "slug": "sugar-salt",
+  "name": "Sugar & Salt",
+  "label": "GROCERY ESSENTIALS",
+  "description": "Essential sugar and salt products for everyday cooking and use.",
+  "image": "https://images.unsplash.com/photo-1587049352851-8d4e89133924?w=800&q=85",
+  "products": [
+   {
+    "name": "VOLGA SUGAR",
+    "sub": "",
+    "description": "Sugar product for everyday household and food preparation requirements.",
+    "image": "https://images.unsplash.com/photo-1587049352851-8d4e89133924?w=800&q=85"
+   },
+   {
+    "name": "MAHMOOD SUGAR",
+    "sub": "",
+    "description": "Sugar product suitable for everyday cooking and sweet preparation.",
+    "image": "https://images.unsplash.com/photo-1587049352851-8d4e89133924?w=800&q=85"
+   },
+   {
+    "name": "BEST SALT",
+    "sub": "",
+    "description": "Salt product for daily cooking and food preparation.",
+    "image": "https://images.unsplash.com/photo-1627485937980-221c88ac04f9?w=800&q=85"
+   },
+   {
+    "name": "AZZURRO SALT",
+    "sub": "",
+    "description": "Salt product for everyday household cooking requirements.",
+    "image": "https://images.unsplash.com/photo-1627485937980-221c88ac04f9?w=800&q=85"
+   },
+   {
+    "name": "NEZO SALT",
+    "sub": "",
+    "description": "Salt product for daily food preparation and cooking.",
+    "image": "https://images.unsplash.com/photo-1627485937980-221c88ac04f9?w=800&q=85"
+   },
+   {
+    "name": "CORAL SALT",
+    "sub": "",
+    "description": "Salt product for everyday cooking and household use.",
+    "image": "https://images.unsplash.com/photo-1627485937980-221c88ac04f9?w=800&q=85"
+   },
+   {
+    "name": "VIVA SALT",
+    "sub": "",
+    "description": "Salt product for daily household and food preparation needs.",
+    "image": "https://images.unsplash.com/photo-1627485937980-221c88ac04f9?w=800&q=85"
+   }
+  ]
+ },
+ {
+  "slug": "detergents",
+  "name": "Detergents & Cleaning Products",
+  "label": "HOUSEHOLD CARE",
+  "description": "Detergent powders and everyday household cleaning products.",
+  "image": "https://images.unsplash.com/photo-1585421514738-01798e348b17?w=800&q=85",
+  "products": [
+   {
+    "name": "TIDE",
+    "sub": "",
+    "description": "Detergent product for everyday laundry cleaning.",
+    "image": "https://images.unsplash.com/photo-1585421514738-01798e348b17?w=800&q=85"
+   },
+   {
+    "name": "ARIEL",
+    "sub": "",
+    "description": "Laundry detergent for everyday washing needs.",
+    "image": "https://images.unsplash.com/photo-1585421514738-01798e348b17?w=800&q=85"
+   },
+   {
+    "name": "TAWASH",
+    "sub": "",
+    "description": "Household cleaning product.",
+    "image": "https://images.unsplash.com/photo-1585421514738-01798e348b17?w=800&q=85"
+   },
+   {
+    "name": "CLOROX",
+    "sub": "",
+    "description": "Household cleaning product.",
+    "image": "https://images.unsplash.com/photo-1585421514738-01798e348b17?w=800&q=85"
+   },
+   {
+    "name": "TAJ",
+    "sub": "",
+    "description": "Household cleaning product.",
+    "image": "https://images.unsplash.com/photo-1585421514738-01798e348b17?w=800&q=85"
+   },
+   {
+    "name": "UJALA",
+    "sub": "",
+    "description": "Laundry care product.",
+    "image": "https://images.unsplash.com/photo-1585421514738-01798e348b17?w=800&q=85"
+   },
+   {
+    "name": "COMFORT DILUTE",
+    "sub": "",
+    "description": "Fabric care product for laundry use.",
+    "image": "https://images.unsplash.com/photo-1585421514738-01798e348b17?w=800&q=85"
+   },
+   {
+    "name": "NO.1 ACTION",
+    "sub": "",
+    "description": "Laundry cleaning product.",
+    "image": "https://images.unsplash.com/photo-1585421514738-01798e348b17?w=800&q=85"
+   },
+   {
+    "name": "FAIRY DISHWASH LIQUID",
+    "sub": "",
+    "description": "Liquid dishwashing product for kitchen cleaning.",
+    "image": "https://images.unsplash.com/photo-1585421514738-01798e348b17?w=800&q=85"
+   },
+   {
+    "name": "BLOOM HAND WASH",
+    "sub": "",
+    "description": "Hand wash for everyday hand hygiene.",
+    "image": "https://images.unsplash.com/photo-1585421514738-01798e348b17?w=800&q=85"
+   },
+   {
+    "name": "LUX HAND WASH",
+    "sub": "",
+    "description": "Hand wash for everyday personal care.",
+    "image": "https://images.unsplash.com/photo-1585421514738-01798e348b17?w=800&q=85"
+   },
+   {
+    "name": "WHITE DETERGENT POWDER",
+    "sub": "",
+    "description": "Detergent powder for laundry cleaning.",
+    "image": "https://images.unsplash.com/photo-1585421514738-01798e348b17?w=800&q=85"
+   },
+   {
+    "name": "WIZ DETERGENT POWDER",
+    "sub": "",
+    "description": "Detergent powder for everyday washing needs.",
+    "image": "https://images.unsplash.com/photo-1585421514738-01798e348b17?w=800&q=85"
+   },
+   {
+    "name": "UJALA SOAP",
+    "sub": "",
+    "description": "Soap product for household cleaning needs.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=800&q=85"
+   },
+   {
+    "name": "DR. WASH SOAP",
+    "sub": "",
+    "description": "Soap product for everyday household use.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=800&q=85"
+   },
+   {
+    "name": "EXO DISH WASH",
+    "sub": "",
+    "description": "Dishwashing product for everyday kitchen cleaning.",
+    "image": "https://images.unsplash.com/photo-1585421514738-01798e348b17?w=800&q=85"
+   }
+  ]
+ },
+ {
+  "slug": "oils",
+  "name": "Oils",
+  "label": "COOKING ESSENTIALS",
+  "description": "Cooking oils and other oil products for household and food use.",
+  "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=800&q=85",
+  "products": [
+   {
+    "name": "HAYAT",
+    "sub": "Cooking & Palm Olein Oil",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=700&q=85"
+   },
+   {
+    "name": "SULTANAK",
+    "sub": "Cooking & Palm Olein Oil",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=700&q=85"
+   },
+   {
+    "name": "SUPER SUN",
+    "sub": "Cooking & Palm Olein Oil",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=700&q=85"
+   },
+   {
+    "name": "AL WAHA",
+    "sub": "Cooking & Palm Olein Oil",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=700&q=85"
+   },
+   {
+    "name": "AL SHAFAA",
+    "sub": "Cooking & Palm Olein Oil",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=700&q=85"
+   },
+   {
+    "name": "AMIR",
+    "sub": "Cooking & Palm Olein Oil",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=700&q=85"
+   },
+   {
+    "name": "SINDBAD",
+    "sub": "Cooking & Palm Olein Oil",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=700&q=85"
+   },
+   {
+    "name": "SUNNY EVERYDAY",
+    "sub": "Cooking & Palm Olein Oil",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=700&q=85"
+   },
+   {
+    "name": "SHIFA GOLD",
+    "sub": "Cooking & Palm Olein Oil",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=700&q=85"
+   },
+   {
+    "name": "MABROOK",
+    "sub": "Vegetable Oils",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=700&q=85"
+   },
+   {
+    "name": "ZAIN",
+    "sub": "Vegetable Oils",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=700&q=85"
+   },
+   {
+    "name": "SHUROOQ",
+    "sub": "Vegetable Oils",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=700&q=85"
+   },
+   {
+    "name": "SUNLITE",
+    "sub": "Vegetable Oils",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=700&q=85"
+   },
+   {
+    "name": "MUMTAZ",
+    "sub": "Vegetable Oils",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=700&q=85"
+   },
+   {
+    "name": "SUNFLOW",
+    "sub": "Sunflower Oils",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=700&q=85"
+   },
+   {
+    "name": "NOOR",
+    "sub": "Sunflower Oils",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=700&q=85"
+   },
+   {
+    "name": "ZAHARA",
+    "sub": "Olive Oils",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=700&q=85"
+   },
+   {
+    "name": "RAFAEL SALGADO",
+    "sub": "Olive Oils",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=700&q=85"
+   },
+   {
+    "name": "PRAN",
+    "sub": "Mustard Oils",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=700&q=85"
+   },
+   {
+    "name": "MUGHAL",
+    "sub": "Mustard Oils",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=700&q=85"
+   },
+   {
+    "name": "VIRGIN",
+    "sub": "Mustard Oils",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=700&q=85"
+   },
+   {
+    "name": "BHARAT",
+    "sub": "Mustard Oils",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=700&q=85"
+   },
+   {
+    "name": "SAATVIK",
+    "sub": "Mustard Oils",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=700&q=85"
+   },
+   {
+    "name": "CBC WHITE COCONUT OIL",
+    "sub": "Coconut Oil",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=700&q=85"
+   }
+  ]
+ },
+ {
+  "slug": "toothpaste-brushes",
+  "name": "Toothpaste & Brushes",
+  "label": "ORAL CARE",
+  "description": "Toothpaste, toothbrushes and everyday oral hygiene products.",
+  "image": "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=800&q=85",
+  "products": [
+   {
+    "name": "COLGATE",
+    "sub": "Toothpaste",
+    "description": "Colgate toothpaste for everyday oral care.",
+    "image": "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "CLOSE UP",
+    "sub": "Toothpaste",
+    "description": "Close Up toothpaste for daily dental hygiene.",
+    "image": "https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "MEDICAM",
+    "sub": "Toothpaste",
+    "description": "Medicam toothpaste for everyday oral care.",
+    "image": "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "DABUR",
+    "sub": "Toothpaste",
+    "description": "Dabur toothpaste for daily dental care.",
+    "image": "https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "PEPSODENT",
+    "sub": "Toothpaste",
+    "description": "Pepsodent toothpaste for everyday oral hygiene.",
+    "image": "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "KP NAMBOOTHIRIS",
+    "sub": "Toothpaste",
+    "description": "KP Namboothiris toothpaste for daily oral care.",
+    "image": "https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "SIGNAL",
+    "sub": "Toothpaste",
+    "description": "Signal toothpaste for everyday dental hygiene.",
+    "image": "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "SENSODYNE",
+    "sub": "Toothpaste",
+    "description": "Sensodyne toothpaste for daily oral care.",
+    "image": "https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "COLGATE BRUSH",
+    "sub": "Toothbrush",
+    "description": "Colgate toothbrush for everyday brushing.",
+    "image": "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "AJAY BRUSH",
+    "sub": "Toothbrush",
+    "description": "Ajay toothbrush for daily oral hygiene.",
+    "image": "https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "ALFELAIJ BRUSH",
+    "sub": "Toothbrush",
+    "description": "AlfelaiJ toothbrush for everyday use.",
+    "image": "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "CONCORD BRUSH",
+    "sub": "Toothbrush",
+    "description": "Concord toothbrush for daily brushing.",
+    "image": "https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "DENTEX BRUSH",
+    "sub": "Toothbrush",
+    "description": "Dentex toothbrush for everyday oral care.",
+    "image": "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "MISWAK UL HARAMAIN STICK",
+    "sub": "Traditional Oral Care",
+    "description": "Traditional Miswak stick for oral hygiene.",
+    "image": "https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?auto=format&fit=crop&w=600&q=80"
+   }
+  ]
+ },
+ {
+  "slug": "milk-products",
+  "name": "Milk & Milk Products",
+  "label": "DAIRY",
+  "description": "Milk and a range of everyday dairy and milk-based products.",
+  "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?w=800&q=85",
+  "products": [
+   {
+    "name": "AL AIN",
+    "sub": "Milk",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "UNIKAI",
+    "sub": "Milk",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "AL MARAI",
+    "sub": "Milk",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "LACNOR",
+    "sub": "Milk",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "NADEC",
+    "sub": "Milk",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "SAFA LONG",
+    "sub": "Milk",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "AL MUDISH",
+    "sub": "Milk",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "ALHAMRA MILK LAIT",
+    "sub": "Milk",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "RETAJ MILK",
+    "sub": "Milk",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "BANIYAS SPIKE",
+    "sub": "Evaporated Milk",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "DR.KITCHEN",
+    "sub": "Evaporated Milk",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "BESTOW",
+    "sub": "Evaporated Milk",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "RAINBOW",
+    "sub": "Evaporated Milk",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "HILWA",
+    "sub": "Condensed Milk",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "SAFA",
+    "sub": "Milk Powder",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "ANCHOR",
+    "sub": "Milk Powder",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "NIDO",
+    "sub": "Milk Powder",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "AL MUDISH",
+    "sub": "Milk Powder",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "AMUL",
+    "sub": "Ghee",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "ASEEL",
+    "sub": "Ghee",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "VERKA",
+    "sub": "Ghee",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "RKG",
+    "sub": "Ghee",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "DELITE ROUND CHEESE",
+    "sub": "Cheese",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "PUCK",
+    "sub": "Milk Cream",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "FRESHO",
+    "sub": "Milk Cream",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=600&q=80"
+   },
+   {
+    "name": "BESTOW",
+    "sub": "Milk Cream",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=600&q=80"
+   }
+  ]
+ }
+]

@@ -1,0 +1,406 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SONIA GENERAL TRADING LLC | Wholesale & Retail</title>
+
+    <meta name="description" content="SONIA GENERAL TRADING LLC offers wholesale and retail trading of beverages, tea, coffee, spices, food items, flour, plastics, pulses, rice, stationery, sugar, salt, detergents, oils, oral care and milk products.">
+
+    <meta name="theme-color" content="#102b46">
+
+    <link rel="stylesheet" href="/static/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="header">
+    <div class="container nav-container">
+
+        <a href="index.html" class="logo">
+            <img src="/static/logo.jpeg"
+                 alt="Sonia General Trading LLC Logo">
+
+            <div class="logo-text">
+                <h2>SONIA</h2>
+                <span>GENERAL TRADING LLC</span>
+                <small>WHOLESALE &amp; RETAIL TRADING</small>
+            </div>
+        </a>
+
+        <nav id="navMenu">
+            <a href="#home">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#products">Products</a>
+            <a href="#services">Services</a>
+            <a href="#delivery">Delivery</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <a href="#contact" class="nav-button">Get In Touch</a>
+
+        <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation"
+                aria-expanded="false">
+            ☰
+        </button>
+
+    </div>
+</header>
+
+
+<!-- ================= HERO SECTION ================= -->
+
+<section class="hero" id="home">
+
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content">
+
+        <p class="eyebrow">
+            YOUR TRUSTED GENERAL TRADING PARTNER
+        </p>
+
+        <h1>{{s.hero_title}}</h1>
+
+        <p class="hero-description">{{s.hero_text}}</p>
+
+        <div class="hero-buttons">
+            <a href="#products" class="btn btn-gold">
+                Explore Our Categories
+            </a>
+
+            <a href="#contact" class="btn btn-outline">
+                Contact Us
+            </a>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ================= COMPANY HIGHLIGHTS ================= -->
+
+<section class="highlights">
+    <div class="container highlight-grid">
+
+        <div class="highlight-item">
+            <h3>01</h3>
+            <p>Wide Product Range</p>
+        </div>
+
+        <div class="highlight-item">
+            <h3>02</h3>
+            <p>Wholesale Trading</p>
+        </div>
+
+        <div class="highlight-item">
+            <h3>03</h3>
+            <p>Retail Trading</p>
+        </div>
+
+        <div class="highlight-item">
+            <h3>04</h3>
+            <p>Own Delivery Vehicles</p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ================= ABOUT SECTION ================= -->
+
+<section class="section about-section" id="about">
+
+    <div class="container about-grid">
+
+        <div class="about-image">
+            <img
+                src="https://images.unsplash.com/photo-1586201375761-83865001e31c?w=1000&q=85"
+                alt="Packaged rice and grocery products">
+        </div>
+
+        <div class="about-content">
+
+            <p class="section-label">ABOUT OUR COMPANY</p>
+
+            <h2>
+                Welcome to <span>SONIA GENERAL TRADING LLC</span>
+            </h2>{% for p in s.about.splitlines() %}<p>{{p}}</p>{% endfor %}<a href="#products" class="btn btn-dark">
+                Explore Categories
+            </a>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ================= PRODUCT CATEGORIES ================= -->
+
+<section class="section products-section" id="products">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <p class="section-label">OUR PRODUCT COLLECTION</p>
+
+            <h2>
+                Explore Our <span>Categories</span>
+            </h2>
+
+            <p>
+                Select a category to view its individual products.
+                Every product will have its own image and enquiry option.
+            </p>
+
+        </div>
+
+
+        <div class="product-grid category-grid">{% for c in cats %}
+<article class="product-card category-card"><a class="category-link" href="/c/{{c.slug}}"><div class="product-image"><img src="{{c.image}}" alt="{{c.name}}" loading="lazy"></div>
+<div class="product-info"><span>{{c.label}}</span><h3>{{c.name}}</h3><p>{{c.description}}</p><span>View Products →</span></div></a></article>{% endfor %}
+</div></div></section>
+<!-- ================= SERVICES SECTION ================= -->
+
+<section class="section services-section" id="services">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <p class="section-label">WHAT WE OFFER</p>
+
+            <h2>
+                Our Trading <span>Services</span>
+            </h2>
+
+            <p>
+                Flexible trading and supply solutions
+                to support different customer requirements.
+            </p>
+        </div>
+
+        <div class="service-grid">{% for l in s.services.splitlines() if l %}{% set a=l.split("|") %}<div class="service-card"><div class="service-icon">📦</div><h3>{{a[0]}}</h3><p>{{a[1]}}</p></div>{% endfor %}</div>
+    </div>
+</section>
+
+
+<!-- ================= DELIVERY SECTION ================= -->
+
+<section class="delivery-section" id="delivery">
+
+    <div class="container delivery-grid">
+
+        <div class="delivery-content">
+
+            <p class="section-label">OUR DELIVERY ADVANTAGE</p>
+
+            <h2>
+                Our Own Vehicles.<br>
+                <span>Reliable Delivery.</span>
+            </h2>
+
+            <p>
+                SONIA GENERAL TRADING LLC operates its own
+                delivery vehicles to support the transportation
+                and distribution of products.
+            </p>
+
+            <p>
+                Our vehicle service helps coordinate product
+                deliveries and provides convenient supply
+                support for wholesale and retail customers.
+            </p>
+
+            <a href="#contact" class="btn btn-gold">
+                Enquire About Delivery
+            </a>
+
+        </div>
+
+        <div class="delivery-image">
+            <img
+                src="/static/soniav.jpeg"
+                alt="Commercial delivery truck">
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ================= WHY CHOOSE US ================= -->
+
+<section class="section why-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <p class="section-label">OUR COMMITMENT</p>
+
+            <h2>
+                Why Choose <span>Us?</span>
+            </h2>
+        </div>
+
+        <div class="why-grid">{% for l in s.why.splitlines() if l %}{% set a=l.split("|") %}<div class="why-card"><div class="why-icon">✓</div><h4>{{a[0]}}</h4><p>{{a[1]}}</p></div>{% endfor %}</div>
+    </div>
+</section>
+
+
+<!-- ================= CONTACT SECTION ================= -->
+
+<section class="section contact-section" id="contact">
+
+    <div class="container contact-grid">
+
+        <div class="contact-content">
+
+            <p class="section-label">GET IN TOUCH</p>
+
+            <h2>
+                Let's Do Business <span>Together.</span>
+            </h2>
+
+            <p>
+                Interested in our products or wholesale supply?
+                Contact SONIA GENERAL TRADING LLC today.
+            </p>
+
+            <div class="contact-detail">
+                <strong>Company Name</strong>
+                <p>SONIA GENERAL TRADING LLC</p>
+            </div>
+
+            <div class="contact-detail">
+                <strong>Phone</strong>
+                <p>{{s.phone}}</p>
+            </div>
+
+            <div class="contact-detail">
+                <strong>Email</strong>
+                <p>{{s.email}}</p>
+            </div>
+
+            <div class="contact-detail">
+                <strong>Location</strong>
+                <p>{{s.location}}</p>
+            </div>
+
+        </div>
+
+
+        <form class="contact-form" method="post" action="/enquiry"><input type="hidden" name="csrf" value="{{csrf}}">
+
+            <h3>Send an Enquiry</h3>
+
+            <input type="text"
+                   name="name"
+                   placeholder="Your Name"
+                   required>
+
+            <input type="email"
+                   name="email"
+                   placeholder="Your Email"
+                   required>
+
+            <input type="tel"
+                   name="phone"
+                   placeholder="Phone Number">
+
+            <select name="product" required><option value="">Select Product Category</option>{% for c in cats %}<option>{{c.name}}</option>{% endfor %}<option>Other</option></select>
+
+            <textarea name="message"
+                      placeholder="Write your enquiry here..."
+                      rows="5"
+                      required></textarea>
+
+            <button type="submit" class="btn btn-dark">
+                Send Enquiry via WhatsApp
+            </button>
+
+        </form>
+
+    </div>
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="container footer-content">
+
+        <div class="footer-about">
+
+            <img
+                src="/static/logo.jpeg"
+                alt="SONIA GENERAL TRADING LLC"
+                class="footer-logo">
+
+            <p>
+                Wholesale and retail trading of a wide range
+                of products with reliable delivery support.
+            </p>
+
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="#home">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#products">Product Categories</a>
+            <a href="#services">Services</a>
+            <a href="#delivery">Delivery</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer-products">
+            <h3>Product Categories</h3>
+            <p>Soft Drinks, Tea &amp; Coffee</p>
+            <p>Spices, Food Items &amp; Flours</p>
+            <p>Plastics, Pulses &amp; Rice</p>
+            <p>Soaps, Detergents &amp; Oral Care</p>
+            <p>Stationery, Sugar, Salt &amp; Oils</p>
+            <p>Milk &amp; Milk Products</p>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © {{year}} SONIA GENERAL TRADING LLC.
+        All Rights Reserved.
+    </div>
+
+</footer>
+
+
+<!-- ================= FLOATING WHATSAPP ================= -->
+
+<a href="https://wa.me/{{s.whatsapp}}"
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Chat with us on WhatsApp">
+
+    <span>WhatsApp</span>
+
+</a>
+
+
+<!-- JAVASCRIPT -->
+
+<script>const t=document.getElementById("menuToggle"),n=document.getElementById("navMenu");t.onclick=()=>t.setAttribute("aria-expanded",n.classList.toggle("show"));n.onclick=()=>n.classList.remove("show")</script>
+
+</body>
+</html>

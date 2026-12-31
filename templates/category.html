@@ -1,0 +1,6 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{{c.name}} | SONIA GENERAL TRADING LLC</title><meta name="description" content="{{c.description}}"><link rel="stylesheet" href="/static/style.css"></head><body>
+<header class="header"><div class="container nav-container"><a href="/" class="logo"><img src="/static/logo.jpeg" alt="Sonia General Trading"></a><a href="/#products" class="btn btn-dark">← All categories</a></div></header>
+<main class="section products-section"><div class="container"><div class="section-heading"><p class="section-label">{{c.label}}</p><h2>{{c.name}}</h2><p>{{c.description}}</p></div>
+<div class="product-grid">{% for p in products %}<article class="product-card"><div class="product-image"><img src="{{p.image or c.image}}" alt="{{p.name}}" loading="lazy"></div>
+<div class="product-info"><span>{{p['sub']}}</span><h3>{{p.name}}</h3><p>{{p.description}}</p><a target="_blank" rel="noopener" href="https://wa.me/{{s.whatsapp}}?text={{('I am interested in ' ~ p.name)|urlencode}}">Enquire on WhatsApp →</a></div></article>
+{% else %}<p>No products yet.</p>{% endfor %}</div></div></main></body></html>

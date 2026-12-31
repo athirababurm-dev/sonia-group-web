@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin</title><style>
+body{font:15px system-ui;margin:0;background:#f5f6f8;color:#102b46}nav{background:#102b46;padding:12px;display:flex;gap:16px;flex-wrap:wrap;align-items:center}nav a{color:#fff}main{max-width:900px;margin:auto;padding:16px}
+input,select,textarea{width:100%;box-sizing:border-box;padding:9px;margin:4px 0 12px;font:inherit}input[type=checkbox]{width:auto}button,.b{background:#102b46;color:#fff;border:0;padding:9px 16px;border-radius:4px;cursor:pointer;text-decoration:none}
+table{width:100%;border-collapse:collapse;background:#fff}td{padding:8px;border-bottom:1px solid #ddd;vertical-align:top}td img{width:48px;height:48px;object-fit:cover}.w{overflow-x:auto}nav form{margin:0}</style></head><body>
+{% macro token() %}<input type="hidden" name="csrf" value="{{csrf}}">{% endmacro %}
+{% macro remove(t,i) %}<form method="post" action="/admin/{{t}}/{{i}}/delete" onsubmit="return confirm('Delete this?')">{{token()}}<button>Delete</button></form>{% endmacro %}
+{% if view!='login' %}<nav>{% for p in ['products','categories','enquiries','settings'] %}<a href="/admin/{{p}}">{{p|title}}</a>{% endfor %}<a href="/" target="_blank">View site</a><form method="post" action="/admin/logout">{{token()}}<button>Log out</button></form></nav>{% endif %}
+<main>{% for m in get_flashed_messages() %}<p><b>{{m}}</b></p>{% endfor %}
+{% if view=='login' %}<h1>Admin login</h1><form method="post">{{token()}}<input type="password" name="password" required autofocus><button>Log in</button></form>
+{% elif view=='list' %}<h1>{{t|title}}</h1><p><a class="b" href="/admin/{{t}}/0">+ Add new</a></p>
+{% if t=='products' %}<form><input name="q" value="{{term}}" placeholder="Search name"><select name="cat"><option value="">All categories</option>{% for c in cats %}<option value="{{c.id}}" {{'selected' if cat==c.id|string}}>{{c.name}}</option>{% endfor %}</select><button>Filter</button></form><p>{{rows|length}} products</p>{% endif %}
+<div class="w"><table>{% for r in rows %}<tr><td>{% if r.image %}<img src="{{r.image}}" alt="">{% endif %}</td><td><b>{{r.name}}</b><br>{{r.category}} {{'(hidden)' if not r.visible}}</td><td><a href="/admin/{{t}}/{{r.id}}">Edit</a></td><td>{{remove(t,r.id)}}</td></tr>{% endfor %}</table></div>
+{% elif view=='edit' %}<h1>{{'Edit' if i else 'Add'}}</h1><form method="post" enctype="multipart/form-data">{{token()}}
+{% for f in fields %}{% if f=='visible' %}<p><label><input type="checkbox" name="visible" {{'checked' if not i or row.visible}}> Show on website</label></p>
+{% elif f=='category_id' %}<label>Category<select name="category_id" required>{% for c in cats %}<option value="{{c.id}}" {{'selected' if row.category_id==c.id}}>{{c.name}}</option>{% endfor %}</select></label>
+{% elif f=='description' %}<label>Description<textarea name="description">{{row.description}}</textarea></label>
+{% else %}<label>{{ {'sub':'Subcategory / type','slug':'Page address (blank = automatic)','image':'Image link','position':'Order (low first)'}.get(f,f|title) }}<input name="{{f}}" value="{{row[f] if row[f] is not none and row else ''}}" {{'required' if f=='name'}}></label>{% endif %}{% endfor %}
+<label>Or upload an image (max 4 MB)<input type="file" name="file" accept=".jpg,.jpeg,.png,.webp"></label><button>Save</button></form>
+{% elif view=='inbox' %}<h1>Enquiries</h1>{% for r in rows %}<p><b>{{r.name}}</b> · {{r.at}} UTC<br>{{r.email}} · {{r.phone}} · {{r.product}}<br>{{r.message}}</p>{{remove('enquiries',r.id)}}<hr>{% else %}<p>No enquiries yet.</p>{% endfor %}
+{% else %}<h1>Site settings</h1><form method="post">{{token()}}{% for k in keys %}<label>{{k|replace('_',' ')|title}}{% if k in ['services','why'] %} (one per line: Title|Text){% endif %}<textarea name="{{k}}" rows="{{4 if k in ['about','services','why','hero_text'] else 1}}">{{s[k]}}</textarea></label>{% endfor %}<label>New admin password<input type="password" name="new_password"></label><button>Save</button></form>{% endif %}</main></body></html>
